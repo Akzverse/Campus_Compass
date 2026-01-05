@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Admin | Campus Compass</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="admin-body">
+    <div class="card login-container">
+      <h2>Admin Login</h2>
+      <input type="password" id="pass" placeholder="Admin Code" />
+      <button onclick="login()">Login</button>
+    </div>
+
+    <div id="panel" class="card" style="display: none">
+      <h2>Admin Panel</h2>
+      <p>Future features:</p>
+      <ul>
+        <li>Edit graph nodes</li>
+        <li>Update rooms</li>
+        <li>Firebase analytics</li>
+      </ul>
+    </div>
+
+    <script>
+      function login() {
+        if (document.getElementById("pass").value === "cit") {
+          document.querySelector(".login-container").style.display = "none";
+          document.getElementById("panel").style.display = "block";
+        } else {
+          alert("Wrong password");
+        }
+      }
+    </script>
+  </body>
+</html>
